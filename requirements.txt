@@ -1,0 +1,9 @@
+openai
+pydantic
+python-dotenv
+tenacity
+tiktoken
+pytest
+rich
+fastapi
+uvicorn

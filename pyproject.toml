@@ -1,0 +1,9 @@
+[project]
+name = "raw-llm-data-engineering-assistant"
+version = "0.1.0"
+description = "No-framework LLM data engineering assistant using raw APIs, structured outputs, validation, logging, and SQL safety checks."
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

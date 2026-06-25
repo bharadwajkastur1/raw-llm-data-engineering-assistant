@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual env
+.venv/
+venv/
+
+# Environment variables
+.env
+
+# Logs and generated outputs
+logs/*.jsonl
+outputs/*.json
+outputs/test_runs/
+reports/*.json
+reports/*.md
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/
